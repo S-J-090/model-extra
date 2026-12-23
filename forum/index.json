@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:48:11.258Z",
+  "updated": "2026-12-23T03:40:54.037Z",
   "tags": [
     "Jenny",
     "Ellie",
@@ -2584,6 +2584,12 @@
         {
           "author": "Shift_J",
           "text": "any bugs etc report it in general chat",
+          "buttons": [],
+          "images": []
+        },
+        {
+          "author": "Shift_J",
+          "text": "and if you want to make custom stuffs for this mod but the tutorial is too confusing (i make that tutorial best suited for me so it might be confusing to other) \nthen just make it, the model the animation then i will implement it for you\nor you can ask me in general chat or dms",
           "buttons": [],
           "images": []
         }
